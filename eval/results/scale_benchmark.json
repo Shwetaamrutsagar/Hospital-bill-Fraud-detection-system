@@ -1,0 +1,77 @@
+{
+  "machine": {
+    "ram_gb": 3.9,
+    "vcpu": 1,
+    "spark_driver_memory": "2g"
+  },
+  "operation": "provider_edges (patient self-join)",
+  "results": [
+    {
+      "size": 350271,
+      "engine": "pandas",
+      "op": "provider_edges",
+      "rows_in": 350271,
+      "rows_out": null,
+      "total_s": 0.32,
+      "read_s": 0.19,
+      "compute_s": 0.13,
+      "status": "ok"
+    },
+    {
+      "size": 350271,
+      "engine": "spark",
+      "op": "provider_edges",
+      "rows_in": 350271,
+      "rows_out": null,
+      "total_s": 16.27,
+      "startup_s": 4.47,
+      "read_s": 5.77,
+      "compute_s": 5.7,
+      "status": "ok"
+    },
+    {
+      "size": 5074752,
+      "engine": "pandas",
+      "op": "provider_edges",
+      "rows_in": 5074752,
+      "rows_out": 1603113,
+      "total_s": 15.03,
+      "read_s": 9.51,
+      "compute_s": 5.51,
+      "status": "ok"
+    },
+    {
+      "size": 5074752,
+      "engine": "spark",
+      "op": "provider_edges",
+      "rows_in": 5074752,
+      "rows_out": 1603113,
+      "total_s": 33.98,
+      "startup_s": 6.21,
+      "read_s": 7.37,
+      "compute_s": 19.99,
+      "status": "ok"
+    },
+    {
+      "size": 20125514,
+      "engine": "pandas",
+      "op": "provider_edges",
+      "rows_in": 20125514,
+      "status": "killed_by_os_oom",
+      "returncode": -9,
+      "total_s": null
+    },
+    {
+      "size": 20125514,
+      "engine": "spark",
+      "op": "provider_edges",
+      "rows_in": 20125514,
+      "rows_out": 7137759,
+      "total_s": 68.99,
+      "startup_s": 5.65,
+      "read_s": 6.96,
+      "compute_s": 55.86,
+      "status": "ok"
+    }
+  ]
+}

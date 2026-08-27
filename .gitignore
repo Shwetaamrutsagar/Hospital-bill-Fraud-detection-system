@@ -1,0 +1,19 @@
+# Data — never push to GitHub
+data/
+
+# Python environment
+.venv/
+
+# Secrets
+.env
+.env.local
+config/users.yaml
+
+# Frontend build
+client/reviewer-app/node_modules/
+client/reviewer-app/dist/
+
+
+# Python cache
+__pycache__/
+*.pyc

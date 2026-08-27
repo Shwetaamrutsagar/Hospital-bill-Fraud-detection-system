@@ -1,0 +1,13 @@
+# Backend user store (your chosen "simple config file" approach).
+# Copy to config/users.yaml on the FastAPI side. Passwords are bcrypt hashes,
+# never plaintext — generate with:
+#   python -c "from passlib.hash import bcrypt; print(bcrypt.hash('review123'))"
+#
+# The React app never reads this file; only the backend does, at /auth/login.
+users:
+  - username: admin
+    role: admin
+    password_hash: "$2b$12$REPLACE_WITH_BCRYPT_HASH_FOR_ADMIN"
+  - username: reviewer1
+    role: reviewer
+    password_hash: "$2b$12$REPLACE_WITH_BCRYPT_HASH_FOR_REVIEWER"
